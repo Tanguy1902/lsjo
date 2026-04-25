@@ -1,0 +1,68 @@
+<!-- 
+  SECTION 2 : LE HERO (PRÉSENTATION)
+  
+  Objectif pédagogique :
+  - Créer une mise en page en deux colonnes (Texte vs Image).
+  - Utiliser 'flex: 1' pour que les deux colonnes prennent la même place.
+  - Travailler la hiérarchie visuelle (Titre H1 très grand).
+-->
+
+<section class="hero">
+    <!-- Colonne de Gauche : Texte et Appel à l'action -->
+    <div class="hero-content">
+        <h1>Réussissez votre lycée avec EduFocus</h1>
+        <p>Une plateforme académique minimaliste conçue par des lycéens, pour des lycéens. Concentrez-vous sur l'essentiel, progressez sereinement.</p>
+        <button class="btn-cta">Découvrir la plateforme →</button>
+    </div>
+
+    <!-- Colonne de Droite : L'illustration -->
+    <div class="hero-image">
+        <!-- L'image doit être dans le dossier 'maquette' -->
+        <img src="../maquette/hero.png" alt="Lycéennes qui étudient">
+    </div>
+</section>
+
+<style>
+    .hero {
+        display: flex;                /* Flexbox pour les deux colonnes */
+        align-items: center;          /* Centre verticalement le texte et l'image */
+        padding: 80px 50px;
+        gap: 50px;                    /* Espace entre les deux colonnes */
+    }
+
+    .hero-content {
+        flex: 1;                      /* Prend la moitié de l'espace */
+    }
+
+    .hero-image {
+        flex: 1;                      /* Prend l'autre moitié */
+    }
+
+    .hero-image img {
+        width: 100%;                  /* L'image remplit toute sa colonne */
+        border-radius: 20px;          /* Bords très arrondis pour un look moderne */
+    }
+
+    .hero-content h1 {
+        font-size: 48px;              /* Un grand titre pour attirer l'oeil */
+        line-height: 1.1;             /* Resserre un peu les lignes du titre */
+        margin-bottom: 20px;
+        color: #1a1a1a;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+        color: #666;
+        margin-bottom: 30px;
+    }
+
+    .btn-cta {
+        background-color: #0056b3;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+</style>

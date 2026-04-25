@@ -1,0 +1,107 @@
+<!-- 
+  SECTION 5 : CONTACT
+  
+  Objectif pédagogique :
+  - Créer un formulaire simple (<form>, <input>, <textarea>).
+  - Aligner les infos de contact à gauche et le formulaire à droite.
+  - Styliser les champs de saisie pour qu'ils prennent toute la largeur.
+-->
+
+<section class="contact">
+    <!-- Infos de contact -->
+    <div class="contact-info">
+        <h2>Nous Contacter</h2>
+        <p>Vous avez une question ou souhaitez contribuer au projet EduFocus ? Envoyez-nous un message.</p>
+        
+        <div class="info-item">
+            <span>📧</span> contact@edufocus.fr
+        </div>
+        <div class="info-item">
+            <span>📍</span> Lycée Jean Moulin, 75000 Paris
+        </div>
+    </div>
+
+    <!-- Le formulaire -->
+    <form class="contact-form">
+        <div class="form-group">
+            <label>Nom complet</label>
+            <input type="text" placeholder="Jean Dupont">
+        </div>
+
+        <div class="form-group">
+            <label>Adresse email</label>
+            <input type="email" placeholder="jean.dupont@email.com">
+        </div>
+
+        <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Votre message ici..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Envoyer le message</button>
+    </form>
+</section>
+
+<style>
+    .contact {
+        display: flex;
+        padding: 80px 50px;
+        gap: 80px;
+        background-color: #fff;
+    }
+
+    .contact-info {
+        flex: 1;
+    }
+
+    .contact-info h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .info-item {
+        margin-top: 20px;
+        font-weight: 500;
+    }
+
+    .contact-form {
+        flex: 1.2;                    /* On donne un peu plus de place au formulaire */
+        background: white;
+        padding: 40px;
+        border: 1px solid #eee;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-group label {
+        display: block;               /* Le label est au-dessus du champ */
+        margin-bottom: 8px;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .form-group input, 
+    .form-group textarea {
+        width: 100%;                  /* Remplit toute la largeur du formulaire */
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-family: inherit;
+    }
+
+    .btn-submit {
+        width: 100%;
+        background-color: #0056b3;
+        color: white;
+        border: none;
+        padding: 15px;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+</style>

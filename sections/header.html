@@ -1,0 +1,73 @@
+<!-- 
+  SECTION 1 : LE HEADER (L'EN-TÊTE)
+  
+  Objectif pédagogique :
+  - Apprendre à utiliser <header> et <nav> (balises sémantiques).
+  - Utiliser Flexbox pour aligner les éléments sur une ligne.
+  - Utiliser 'justify-content: space-between' pour écarter le logo, le menu et les boutons.
+-->
+
+<header class="header">
+    <!-- Le Logo à gauche -->
+    <div class="logo">EduFocus</div>
+
+    <!-- Le Menu au centre -->
+    <nav class="nav">
+        <a href="#home">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Les Boutons à droite -->
+    <div class="auth-buttons">
+        <button class="btn-login">Se connecter</button>
+        <button class="btn-signup">S'inscrire</button>
+    </div>
+</header>
+
+<style>
+    /* Styles pour le Header */
+    .header {
+        display: flex;                /* On active Flexbox */
+        justify-content: space-between; /* On pousse les éléments aux extrémités */
+        align-items: center;          /* On centre verticalement */
+        padding: 20px 50px;           /* Un peu d'espace intérieur */
+        background-color: #fff;
+        border-bottom: 1px solid #eee; /* Une petite ligne grise en bas */
+    }
+
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: #0056b3;
+    }
+
+    .nav a {
+        margin: 0 15px;               /* Espace entre les liens */
+        text-decoration: none;        /* On enlève le soulignement */
+        color: #333;
+        font-weight: 500;
+    }
+
+    .nav a:hover {
+        color: #0056b3;               /* Change de couleur au survol */
+    }
+
+    .btn-login {
+        background: none;
+        border: none;
+        color: #333;
+        cursor: pointer;
+        margin-right: 15px;
+    }
+
+    .btn-signup {
+        background-color: #0056b3;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;           /* Bords arrondis */
+        cursor: pointer;
+    }
+</style>

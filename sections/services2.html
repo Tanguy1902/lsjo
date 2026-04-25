@@ -1,0 +1,82 @@
+<!-- 
+  SECTION : SERVICES (AVEC FONTAWESOME)
+  
+  Objectif pédagogique :
+  - Apprendre à utiliser une bibliothèque d'icônes externe.
+  - Comprendre que les icônes se stylisent comme du texte (color, font-size).
+-->
+
+<!-- N'oubliez pas d'ajouter le lien CDN FontAwesome dans le <head> de votre index.html ! -->
+
+<section class="services">
+    <h2>Nos Services</h2>
+    <div class="underline"></div>
+
+    <div class="services-grid">
+        <!-- Carte 1 -->
+        <div class="card">
+            <div class="card-icon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+            <h3>Fiches de Révision</h3>
+            <p>Des résumés de cours structurés pour aller droit au but sans perdre de temps.</p>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="card">
+            <div class="card-icon">
+                <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <h3>Planning d'Étude</h3>
+            <p>Générez des calendriers de révision personnalisés selon vos échéances.</p>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="card">
+            <div class="card-icon">
+                <i class="fa-solid fa-users-rectangle"></i>
+            </div>
+            <h3>Groupes d'Entraide</h3>
+            <p>Connectez-vous avec d'autres élèves pour progresser ensemble.</p>
+        </div>
+    </div>
+</section>
+
+<style>
+    .services {
+        padding: 80px 50px;
+        text-align: center;
+        background-color: #fcfcfc;
+    }
+
+    .services-grid {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        background: white;
+        padding: 40px 30px;
+        border-radius: 12px;
+        border: 1px solid #eee;
+        width: 300px;
+        text-align: left;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    /* Styliser les icônes FontAwesome */
+    .card-icon {
+        color: #0056b3;       /* Couleur de l'icône */
+        font-size: 40px;      /* Taille de l'icône */
+        margin-bottom: 20px;
+    }
+
+    .underline {
+        width: 60px;
+        height: 4px;
+        background-color: #0056b3;
+        margin: 10px auto 40px;
+    }
+</style>

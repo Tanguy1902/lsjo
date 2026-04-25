@@ -1,0 +1,88 @@
+<!-- 
+  SECTION 4 : LES SERVICES
+  
+  Objectif pédagogique :
+  - Créer une grille de cartes identiques.
+  - Utiliser 'justify-content: center' pour centrer les cartes.
+  - Ajouter des ombres portées (box-shadow) pour l'effet "carte".
+-->
+
+<section class="services">
+    <h2>Nos Services</h2>
+    <div class="underline"></div>
+
+    <div class="services-grid">
+        <!-- Carte 1 -->
+        <div class="card">
+            <div class="card-icon">📘</div>
+            <h3>Fiches de Révision</h3>
+            <p>Des résumés de cours structurés pour aller droit au but sans perdre de temps.</p>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="card">
+            <div class="card-icon">📅</div>
+            <h3>Planning d'Étude</h3>
+            <p>Générez des calendriers de révision personnalisés selon vos échéances et objectifs.</p>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="card">
+            <div class="card-icon">🤝</div>
+            <h3>Groupes d'Entraide</h3>
+            <p>Connectez-vous avec d'autres élèves pour résoudre des problèmes complexes ensemble.</p>
+        </div>
+    </div>
+</section>
+
+<style>
+    .services {
+        padding: 80px 50px;
+        text-align: center;           /* Centre le titre et la ligne */
+        background-color: #fcfcfc;
+    }
+
+    .underline {
+        width: 60px;
+        height: 4px;
+        background-color: #0056b3;
+        margin: 10px auto 40px;      /* Centre la petite ligne bleue */
+    }
+
+    .services-grid {
+        display: flex;                /* Les cartes se mettent sur une ligne */
+        justify-content: center;      /* Centre le groupe de cartes */
+        gap: 30px;                    /* Espace entre chaque carte */
+        flex-wrap: wrap;              /* Si l'écran est petit, les cartes passent en dessous */
+    }
+
+    .card {
+        background: white;
+        padding: 40px 30px;
+        border-radius: 12px;
+        border: 1px solid #eee;
+        width: 300px;                 /* Taille fixe pour chaque carte */
+        text-align: left;             /* Texte aligné à gauche dans la carte */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Ombre légère */
+        transition: transform 0.3s;   /* Pour une petite animation au survol */
+    }
+
+    .card:hover {
+        transform: translateY(-10px); /* La carte monte un peu au survol */
+    }
+
+    .card-icon {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .card h3 {
+        margin-bottom: 15px;
+        font-size: 20px;
+    }
+
+    .card p {
+        color: #666;
+        font-size: 15px;
+    }
+</style>
