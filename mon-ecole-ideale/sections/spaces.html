@@ -1,0 +1,102 @@
+<!-- 
+  SECTION : NOS ESPACES - Thème "Mon École Idéale"
+-->
+
+<section class="spaces">
+    <div class="container">
+        <h2>Des espaces pensés pour s'épanouir</h2>
+        <div class="spaces-grid">
+            <!-- Espace 1 -->
+            <div class="space-item">
+                <div class="space-img">
+                    <img src="maquette/garden.jpg" alt="Le Jardin">
+                </div>
+                <div class="space-info">
+                    <h3>Le Jardin Suspendu</h3>
+                    <p>Un espace de lecture et de cours en extérieur, entouré de plantes aromatiques.</p>
+                </div>
+            </div>
+
+            <!-- Espace 2 -->
+            <div class="space-item">
+                <div class="space-img">
+                    <img src="maquette/lab.jpg" alt="Le Labo">
+                </div>
+                <div class="space-info">
+                    <h3>Le Labo de Création</h3>
+                    <p>Imprimantes 3D, établis de menuiserie et matériel électronique à disposition.</p>
+                </div>
+            </div>
+
+            <!-- Espace 3 -->
+            <div class="space-item">
+                <div class="space-img">
+                    <img src="maquette/zen.jpg" alt="Zone Zen">
+                </div>
+                <div class="space-info">
+                    <h3>La Bulle de Calme</h3>
+                    <p>Un espace silencieux avec des poufs et une lumière douce pour se reposer.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .spaces {
+        padding: 80px 0;
+        background-color: #f9f9f9;
+    }
+
+    .spaces h2 {
+        text-align: center;
+        margin-bottom: 50px;
+        font-size: 32px;
+    }
+
+    .spaces-grid {
+        display: flex;
+        flex-direction: column; /* On les empile verticalement */
+        gap: 40px;
+    }
+
+    .space-item {
+        display: flex;
+        align-items: center;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden; /* Pour que l'image respecte les bords arrondis */
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    /* Un sur deux, on inverse l'ordre ! */
+    .space-item:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .space-img {
+        flex: 1;
+        height: 300px;
+    }
+
+    .space-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* L'image remplit tout l'espace sans se déformer */
+    }
+
+    .space-info {
+        flex: 1;
+        padding: 40px;
+    }
+
+    .space-info h3 {
+        color: #27ae60;
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .space-info p {
+        color: #666;
+    }
+</style>
