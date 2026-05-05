@@ -14,7 +14,11 @@
     <!-- Barre de Navigation -->
     <header class="header container">
         <div class="logo">EduFocus</div>
-        <nav class="nav">
+        <!-- Bouton Burger (visible uniquement en mobile) -->
+        <button class="burger" id="burger-btn">
+            <i class="fa-solid fa-bars" id="burger-icon"></i>
+        </button>
+        <nav class="nav" id="nav-menu">
             <a href="#">Accueil</a>
             <a href="#">À propos</a>
             <a href="#">Services</a>
@@ -24,6 +28,8 @@
             <button class="btn-primary">S'inscrire</button>
         </div>
     </header>
+    <!-- Overlay pour fermer le menu en cliquant à côté -->
+    <div class="nav-overlay" id="nav-overlay"></div>
 
     <!-- Section Hero avec fond image -->
     <section class="hero">
@@ -113,5 +119,7 @@
         </div>
     </footer>
 
+    <!-- Script pour le menu burger -->
+    <script src="script.js"></script>
 </body>
 </html>
